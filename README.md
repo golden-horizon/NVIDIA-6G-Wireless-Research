@@ -104,6 +104,8 @@ Where:
 
 Higher frequencies experience greater free-space path loss when antenna gains remain equal.
 
+![Free-Space Path Loss](images/5G%20and%206%20G%20signal%20propagation.png)
+
 ### 4.4. Decibels (dB)
 
 Decibels express the logarithmic ratio between two quantities.
@@ -179,6 +181,8 @@ P_{rx}=-62.45\text{ dBm}
 $$
 
 Directional antennas and beamforming can help compensate for high propagation losses.
+
+![Received Signal Power](images/Recived%20Signal%20Power%20vs%20Distance.png)
 
 ### 4.7. Signal-to-Noise Ratio (SNR)
 
@@ -274,6 +278,8 @@ The following illustrative values were selected for the simulation:
 
 Actual penetration loss depends on material, thickness, frequency and angle of incidence.
 
+![Building Penetration Loss](images/Impact%20of%20building%20penetration%20loss.png)
+
 ### 4.11. Multipath Propagation
 
 A receiver may receive multiple copies of the same transmitted signal through direct and reflected paths.
@@ -334,6 +340,8 @@ Where:
 | 360° | Maximum constructive interference |
 
 Multipath interference can increase or decrease the received signal strength depending on the relative phase and amplitude of the arriving signals.
+
+![Multipath Interference](images/Multipath%20Interference.png)
 
 ## 5. Practical Python Experiments
 
@@ -438,7 +446,7 @@ Advanced GPU-accelerated simulations are planned, subject to access to compatibl
 
 ## 11. Author
 
-**Navid Ghobadpour**
+![Navid Ghobadpour](https://img.shields.io/badge/Navid%20Ghobadpour-76B900?style=for-the-badge)
 
 - Bachelor of Information Technology Student — Adelaide University
 - NVIDIA 6G Developer Program Member
