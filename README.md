@@ -446,7 +446,7 @@ Advanced GPU-accelerated simulations are planned, subject to access to compatibl
 
 ## 11. Author
 
-![Navid Ghobadpour](https://img.shields.io/badge/Navid%20Ghobadpour-76B900?style=for-the-badge)
+![Navid Ghobadpour](https://img.shields.io/badge/Author-Navid%20Ghobadpour-76B900?style=for-the-badge)
 
 - Bachelor of Information Technology Student — Adelaide University
 - NVIDIA 6G Developer Program Member
